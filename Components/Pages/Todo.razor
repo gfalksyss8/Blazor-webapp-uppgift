@@ -1,0 +1,27 @@
+﻿@page "/todo"
+
+<PageTitle>Todo</PageTitle>
+
+<h1>Todo:</h1>
+
+<input @bind="newText"/>
+
+<button class="btn btn-primary" @onclick="AddText">Add</button>
+
+<ul>
+    @foreach (var item in todo) {
+        <li>@item</li>
+        }
+</ul>
+
+@code {
+
+string newText = string.Empty;
+List<string> todo = new List<string>{"test", "test2", "test3"};
+
+void AddText() {
+    todo.Add(newText);
+    newText = string.Empty;
+}
+
+}

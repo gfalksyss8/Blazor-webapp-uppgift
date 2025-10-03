@@ -20,7 +20,6 @@ C:\Users\Gustav\Documents\Newton\BlazorSample\obj\Debug\net9.0\scopedcss\Compone
 C:\Users\Gustav\Documents\Newton\BlazorSample\obj\Debug\net9.0\scopedcss\Components\Layout\NavMenu.razor.rz.scp.css
 C:\Users\Gustav\Documents\Newton\BlazorSample\obj\Debug\net9.0\scopedcss\bundle\BlazorSample.styles.css
 C:\Users\Gustav\Documents\Newton\BlazorSample\obj\Debug\net9.0\scopedcss\projectbundle\BlazorSample.bundle.scp.css
-C:\Users\Gustav\Documents\Newton\BlazorSample\obj\Debug\net9.0\compressed\dpi1hy98vq-khy4lop6wu.gz
 C:\Users\Gustav\Documents\Newton\BlazorSample\obj\Debug\net9.0\compressed\cp117324jn-bqjiyaj88i.gz
 C:\Users\Gustav\Documents\Newton\BlazorSample\obj\Debug\net9.0\compressed\pxmy958gsz-c2jlpeoesf.gz
 C:\Users\Gustav\Documents\Newton\BlazorSample\obj\Debug\net9.0\compressed\98vmnp6xpi-erw9l3u2r3.gz
@@ -76,3 +75,5 @@ C:\Users\Gustav\Documents\Newton\BlazorSample\obj\Debug\net9.0\refint\BlazorSamp
 C:\Users\Gustav\Documents\Newton\BlazorSample\obj\Debug\net9.0\BlazorSample.pdb
 C:\Users\Gustav\Documents\Newton\BlazorSample\obj\Debug\net9.0\BlazorSample.genruntimeconfig.cache
 C:\Users\Gustav\Documents\Newton\BlazorSample\obj\Debug\net9.0\ref\BlazorSample.dll
+C:\Users\Gustav\Documents\Newton\BlazorSample\obj\Debug\net9.0\BlazorSample.sourcelink.json
+C:\Users\Gustav\Documents\Newton\BlazorSample\obj\Debug\net9.0\compressed\dpi1hy98vq-ztjjxx7owe.gz
